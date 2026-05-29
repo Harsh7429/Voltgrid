@@ -15,11 +15,11 @@
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 [![Canvas API](https://img.shields.io/badge/Canvas_API-00D4FF?style=for-the-badge&logo=html5&logoColor=white)](#)
 [![No Dependencies](https://img.shields.io/badge/Zero_Dependencies-00C851?style=for-the-badge)](#)
-[![Play Now](https://img.shields.io/badge/▶_Play_Now-FF6B35?style=for-the-badge)](#-live-demo)
+[![Play Now](https://img.shields.io/badge/▶_Play_Now-FF6B35?style=for-the-badge)](https://voltgrid.netlify.app/)
 
 **A browser-based puzzle-defense game built with pure Vanilla JS + Canvas API**
 
-[🎮 Play Live](#-live-demo) · [📖 How to Play](#-how-to-play) · [🏗️ Architecture](#️-technical-architecture) · [🚀 Deploy](#-deployment)
+[🎮 Play Live](https://voltgrid.netlify.app/) · [📖 How to Play](#-how-to-play) · [🏗️ Architecture](#️-technical-architecture) · [🚀 Deploy](#-deployment)
 
 </div>
 
@@ -173,7 +173,7 @@ Your game will be live at: `https://YOUR_USERNAME.github.io/voltgrid/`
 
 1. Go to [netlify.com](https://netlify.com) → **Add new site → Deploy manually**
 2. Drag the `index.html` file onto the deploy area
-3. Done — you get a live URL instantly (e.g. `voltgrid.netlify.app`)
+3. Done — live at **https://voltgrid.netlify.app/** ✅
 
 ---
 
